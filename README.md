@@ -9,9 +9,9 @@
 - **Languages & Tools**  
   Python (Pandas, NumPy, MatPlotLib)  
   R (R Studio)  
-  SQL (MySQL)
-  Tableau
-  Excel
+  SQL (MySQL)  
+  Tableau  
+  Excel  
 
 - **Core Competencies**  
   Data Wrangling  
