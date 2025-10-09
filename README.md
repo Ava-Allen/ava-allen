@@ -9,7 +9,8 @@
 - **Languages & Tools**  
   Python (Pandas, NumPy, MatPlotLib)  
   R (R Studio)  
-  SQL (MySQL)  
+  SQL (MySQL)
+  Tableau
   Excel
 
 - **Core Competencies**  
