@@ -1,8 +1,8 @@
 <h1 align="center">👋 Hi, I'm Ava!</h1>
-<h3 align="center">MBA Candidate @ SUNY New Paltz</h3>
+<h3 align="center">MBA, B.S. Business Analytics</h3>
 
 - 👀 I’m currently interested in **Machine Learning, Statistics, and Information Systems/Technology**
-- 📚 I hold a **B.S. in Business Analytics** from the State University of New York at New Paltz
+- 📚 I hold a **B.S. in Business Analytics** & **MBA** from the State University of New York at New Paltz
 
 <h3 align="left"> 🛠️ Skills</h3>
 
